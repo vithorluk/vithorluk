@@ -173,8 +173,11 @@ I work across the whole model-to-production path: foundation model integration (
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=vithorluk&show_icons=true&theme=dark&text_color=C9C9C9&hide_border=true&bg_color=000000&title_color=D4AF37&icon_color=D4AF37&labelColor=111111&count_private=true" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vithorluk&layout=compact&theme=dark&text_color=C9C9C9&hide_border=true&bg_color=000000&title_color=D4AF37" alt="top languages" />
+<img src="https://streak-stats.demolab.com/?user=vithorluk&theme=dark&hide_border=true&background=000000&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9C9C9&dates=8A8A8A" alt="streak" />
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/D4AF37/vithorluk" alt="contributions" width="720" />
 
 </div>
 
