@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0b1220,100:000000&height=220&section=header&text=Vithor%20Varela&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20AI%20Engineer%20%2F%20Senior%20AI%20Platform%20Engineer&descSize=22&descAlignY=60" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=LLM+Gateways+%26+Guardrails+in+production;RAG+pipelines+%7C+Agentic+AI+%7C+Multi-Agent+Systems;LLM+Observability+%26+Evaluation+at+scale;7%2B+years+shipping+software+with+Python+%26+TypeScript" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=AI+Systems+Architecture+Consulting+for+Engineering+Teams;LLM+Gateways+%26+Guardrails+in+production;RAG+pipelines+%7C+Agentic+AI+%7C+Multi-Agent+Systems;LLM+Observability+%26+Evaluation+at+scale;7%2B+years+shipping+software+with+Python+%26+TypeScript" alt="typing" />
 </a>
 
 <br/>
@@ -24,7 +24,21 @@
 
 I work across the whole model-to-production path: foundation model integration (Bedrock, Vertex AI, Azure OpenAI, OpenAI, Claude, LiteLLM), retrieval, guardrails, evaluation, and the observability that tells you what it all costs and whether it works.
 
+Beyond building, I work as a **consultant to engineering teams on AI systems architecture**: helping teams choose the right design for LLM platforms, agents and RAG, set up evaluation and guardrails early, and avoid the costly rewrites that come from treating AI like a regular feature. I have built and led AI engineering teams, interviewed 30+ engineers for one, and mentored others on serverless and cloud-native delivery.
+
 > *Make it work, make it measurable, then make it scale.*
+
+---
+
+## How I help teams
+
+| Engagement | What you get |
+|---|---|
+| **Architecture review** | A written assessment of your LLM, agent or RAG design: risks, bottlenecks, cost drivers and a prioritized roadmap |
+| **Reference architecture** | Target design for an LLM gateway, retrieval layer or multi-agent system, with ADRs and clear build vs buy decisions |
+| **Safety and guardrails** | Prompt injection defense, data exfiltration controls and fail-closed contracts, designed before launch |
+| **Evaluation and observability** | Eval suites, tracing, cost and quality dashboards so every model change ships with evidence |
+| **Team enablement** | Hiring support, technical mentoring and working agreements so the team can run the system without me |
 
 ---
 
@@ -185,7 +199,7 @@ I work across the whole model-to-production path: foundation model integration (
 
 <div align="center">
 
-### Open to connect on LLM platforms, agentic systems and LLMOps
+### Open to consulting on AI systems architecture, LLM platforms and agentic systems
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=3B82F6)](https://linkedin.com/in/vithor-varela)
 
