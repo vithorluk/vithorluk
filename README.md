@@ -130,9 +130,9 @@ Beyond building, I work as a **consultant to engineering teams on AI systems arc
 
 <div align="center">
 
-<img src="assets/logos/workiva.png" alt="Workiva" width="150" />&nbsp;<img src="assets/logos/transcenda.png" alt="Transcenda" width="150" />&nbsp;<img src="assets/logos/american-express.png" alt="American Express" width="150" />&nbsp;<img src="assets/logos/stellantis.png" alt="Stellantis" width="150" />&nbsp;<img src="assets/logos/going2.png" alt="Going2" width="150" />
+<img src="https://raw.githubusercontent.com/vithorluk/vithorluk/main/assets/logos/workiva.png" alt="Workiva" width="150" />&nbsp;<img src="https://raw.githubusercontent.com/vithorluk/vithorluk/main/assets/logos/transcenda.png" alt="Transcenda" width="150" />&nbsp;<img src="https://raw.githubusercontent.com/vithorluk/vithorluk/main/assets/logos/american-express.png" alt="American Express" width="150" />&nbsp;<img src="https://raw.githubusercontent.com/vithorluk/vithorluk/main/assets/logos/stellantis.png" alt="Stellantis" width="150" />&nbsp;<img src="https://raw.githubusercontent.com/vithorluk/vithorluk/main/assets/logos/going2.png" alt="Going2" width="150" />
 
-<img src="assets/logos/infox.png" alt="Infox" width="150" />&nbsp;<img src="assets/logos/uplandme.png" alt="Upland" width="150" />&nbsp;<img src="assets/logos/ewally.png" alt="Ewally" width="150" />&nbsp;<img src="assets/logos/venx.png" alt="Venx Tecnologia" width="150" />&nbsp;<img src="assets/logos/ifrn.png" alt="IFRN" width="150" />
+<img src="https://raw.githubusercontent.com/vithorluk/vithorluk/main/assets/logos/infox.png" alt="Infox" width="150" />&nbsp;<img src="https://raw.githubusercontent.com/vithorluk/vithorluk/main/assets/logos/uplandme.png" alt="Upland" width="150" />&nbsp;<img src="https://raw.githubusercontent.com/vithorluk/vithorluk/main/assets/logos/ewally.png" alt="Ewally" width="150" />&nbsp;<img src="https://raw.githubusercontent.com/vithorluk/vithorluk/main/assets/logos/venx.png" alt="Venx Tecnologia" width="150" />&nbsp;<img src="https://raw.githubusercontent.com/vithorluk/vithorluk/main/assets/logos/ifrn.png" alt="IFRN" width="150" />
 
 </div>
 
