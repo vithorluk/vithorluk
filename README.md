@@ -130,17 +130,9 @@ Beyond building, I work as a **consultant to engineering teams on AI systems arc
 
 <div align="center">
 
-![Workiva](https://img.shields.io/badge/Workiva-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
-![Transcenda](https://img.shields.io/badge/Transcenda-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
-![American Express](https://img.shields.io/badge/American_Express-0d1117?style=for-the-badge&logo=americanexpress&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
-![Stellantis](https://img.shields.io/badge/Stellantis-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
-![Going2](https://img.shields.io/badge/Going2-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
+<img src="assets/logos/workiva.png" alt="Workiva" width="150" />&nbsp;<img src="assets/logos/transcenda.png" alt="Transcenda" width="150" />&nbsp;<img src="assets/logos/american-express.png" alt="American Express" width="150" />&nbsp;<img src="assets/logos/stellantis.png" alt="Stellantis" width="150" />&nbsp;<img src="assets/logos/going2.png" alt="Going2" width="150" />
 
-![Infox](https://img.shields.io/badge/Infox-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
-![Uplandme](https://img.shields.io/badge/Uplandme-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
-![Ewally](https://img.shields.io/badge/Ewally-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
-![Venx](https://img.shields.io/badge/Venx-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
-![IFRN](https://img.shields.io/badge/IFRN-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
+<img src="assets/logos/infox.png" alt="Infox" width="150" />&nbsp;<img src="assets/logos/uplandme.png" alt="Uplandme" width="150" />&nbsp;<img src="assets/logos/ewally.png" alt="Ewally" width="150" />&nbsp;<img src="assets/logos/venx.png" alt="Venx" width="150" />&nbsp;<img src="assets/logos/ifrn.png" alt="IFRN" width="150" />
 
 </div>
 
