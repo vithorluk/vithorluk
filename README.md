@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0b1220,100:000000&height=220&section=header&text=Vithor%20Varela&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20AI%20Engineer&descSize=22&descAlignY=60" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0b1220,100:000000&height=220&section=header&text=Vithor%20Varela&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20AI%20Engineer%20%2F%20Senior%20AI%20Platform%20Engineer&descSize=22&descAlignY=60" alt="header" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=LLM+Gateways+%26+Guardrails+in+production;RAG+pipelines+%7C+Agentic+AI+%7C+Multi-Agent+Systems;LLM+Observability+%26+Evaluation+at+scale;7%2B+years+shipping+software+%E2%80%94+Python+%26+TypeScript" alt="typing" />
