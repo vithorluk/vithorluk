@@ -8,7 +8,7 @@
 
 <br/>
 
-![Location](https://img.shields.io/badge/📍_Parnamirim,_Brazil_(Remote)-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117)
+![Location](https://img.shields.io/badge/Parnamirim,_Brazil_(Remote)-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117)
 ![English](https://img.shields.io/badge/English-C1-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117)
 ![Profile Views](https://komarev.com/ghpvc/?username=vithorluk&label=Profile+views&color=3B82F6&labelColor=0d1117&style=for-the-badge)
 
@@ -18,7 +18,7 @@
 
 ---
 
-## 👋 About me
+## About me
 
 **Senior AI Engineer with 7+ years of software engineering experience** building production Generative AI and LLM applications. I design and ship **RAG pipelines, AI agents and multi-agent systems, LLMOps platforms, and secure enterprise LLM gateways**, in Python and TypeScript, on AWS, GCP, Azure and Kubernetes.
 
@@ -28,19 +28,19 @@ I work across the whole model-to-production path: foundation model integration (
 
 ---
 
-## 🏆 Impact highlights
+## Impact highlights
 
 | | |
 |---|---|
-| 🛡️ **100% of LLM traffic screened** | Prompt/response guardrails on an enterprise LLM gateway (LiteLLM + Vertex AI Model Armor + Azure Prompt Shield) with a **fail-closed** contract so no unscreened request reaches a model |
-| 📡 **Millions of spans & traces** | Production LLM observability with OpenTelemetry, GenAI metrics and per-feature cost attribution; Datadog dashboards & alerts as code |
-| 👥 **20,000+ users** | Built an enterprise GenAI Gateway across 4 business areas with multi-backend RAG (pgvector, OpenSearch, Kendra) on Bedrock & SageMaker |
-| 🤖 **Agentic AI team lead** | Interviewed 30+ engineers to build an AI Engineering team and led the next-gen authentication system for thousands of employees |
-| 🏁 **MLOps in production** | Deployed a neural network generating races for 20,000+ users, owning the full MLOps lifecycle |
+| **100% of LLM traffic screened** | Prompt/response guardrails on an enterprise LLM gateway (LiteLLM + Vertex AI Model Armor + Azure Prompt Shield) with a **fail-closed** contract so no unscreened request reaches a model |
+| **Millions of spans & traces** | Production LLM observability with OpenTelemetry, GenAI metrics and per-feature cost attribution; Datadog dashboards & alerts as code |
+| **20,000+ users** | Built an enterprise GenAI Gateway across 4 business areas with multi-backend RAG (pgvector, OpenSearch, Kendra) on Bedrock & SageMaker |
+| **Agentic AI team lead** | Interviewed 30+ engineers to build an AI Engineering team and led the next-gen authentication system for thousands of employees |
+| **MLOps in production** | Deployed a neural network generating races for 20,000+ users, owning the full MLOps lifecycle |
 
 ---
 
-## 🧰 Tech stack
+## Tech stack
 
 <div align="center">
 
@@ -112,7 +112,7 @@ I work across the whole model-to-production path: foundation model integration (
 
 ---
 
-## 💼 Experience
+## Experience
 
 <details open>
 <summary><b>Senior AI Engineer</b>, Transcenda (client: Workiva) · 2026 to Present</summary>
@@ -151,7 +151,7 @@ I work across the whole model-to-production path: foundation model integration (
 <br/>
 
 - **Generative AI Software Engineer (Going2):** NL2SQL chatbot with Flowise + LangChain; GenAI features on GCP with Terraform
-- **Backend Engineer (Infox):** 6+ payment microservices, test coverage 80% → 90%, serverless CI/CD on AWS
+- **Backend Engineer (Infox):** 6+ payment microservices, test coverage 80% to 90%, serverless CI/CD on AWS
 - **Backend & MLOps Engineer (Uplandme):** production neural network for 20,000+ users, RabbitMQ microservices, Kubernetes
 - **Full Stack (Ewally), Backend (Venx, IFRN):** instant payments on serverless AWS, healthcare data platforms, Django backends
 
@@ -159,17 +159,17 @@ I work across the whole model-to-production path: foundation model integration (
 
 ---
 
-## 🎓 Education & certifications
+## Education & certifications
 
-- 🎓 **Post Graduate in Artificial Intelligence and Data Science**: UNINTER (2024)
-- 🎓 **Technologist in Systems Analysis and Development**: IFRN (2022)
-- 📜 **Anthropic**: Introduction to MCP · Model Context Protocol: Advanced Topics
-- 📜 **DeepLearning.AI**: Agentic AI · LLMOps · LLMs as Operating Systems: Agent Memory · Long-Term Agentic Memory with LangGraph · AI Agents in LangGraph · Generative AI with LLMs
-- 📜 **Databricks**: Generative AI Fundamentals
+- **Post Graduate in Artificial Intelligence and Data Science**: UNINTER (2024)
+- **Technologist in Systems Analysis and Development**: IFRN (2022)
+- **Anthropic**: Introduction to MCP · Model Context Protocol: Advanced Topics
+- **DeepLearning.AI**: Agentic AI · LLMOps · LLMs as Operating Systems: Agent Memory · Long-Term Agentic Memory with LangGraph · AI Agents in LangGraph · Generative AI with LLMs
+- **Databricks**: Generative AI Fundamentals
 
 ---
 
-## 📊 GitHub stats
+## GitHub stats
 
 <div align="center">
 
@@ -185,7 +185,7 @@ I work across the whole model-to-production path: foundation model integration (
 
 <div align="center">
 
-### 🤝 Open to connect on LLM platforms, agentic systems and LLMOps
+### Open to connect on LLM platforms, agentic systems and LLMOps
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=3B82F6)](https://linkedin.com/in/vithor-varela)
 
