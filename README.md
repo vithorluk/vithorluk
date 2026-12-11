@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0b1220,100:000000&height=220&section=header&text=Vithor%20Varela&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20AI%20Engineer%20%2F%20Senior%20AI%20Platform%20Engineer&descSize=22&descAlignY=60" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=LLM+Gateways+%26+Guardrails+in+production;RAG+pipelines+%7C+Agentic+AI+%7C+Multi-Agent+Systems;LLM+Observability+%26+Evaluation+at+scale;7%2B+years+shipping+software+%E2%80%94+Python+%26+TypeScript" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=LLM+Gateways+%26+Guardrails+in+production;RAG+pipelines+%7C+Agentic+AI+%7C+Multi-Agent+Systems;LLM+Observability+%26+Evaluation+at+scale;7%2B+years+shipping+software+with+Python+%26+TypeScript" alt="typing" />
 </a>
 
 <br/>
@@ -20,7 +20,7 @@
 
 ## 👋 About me
 
-**Senior AI Engineer with 7+ years of software engineering experience** building production Generative AI and LLM applications. I design and ship **RAG pipelines, AI agents and multi-agent systems, LLMOps platforms, and secure enterprise LLM gateways** — in Python and TypeScript, on AWS, GCP, Azure and Kubernetes.
+**Senior AI Engineer with 7+ years of software engineering experience** building production Generative AI and LLM applications. I design and ship **RAG pipelines, AI agents and multi-agent systems, LLMOps platforms, and secure enterprise LLM gateways**, in Python and TypeScript, on AWS, GCP, Azure and Kubernetes.
 
 I work across the whole model-to-production path: foundation model integration (Bedrock, Vertex AI, Azure OpenAI, OpenAI, Claude, LiteLLM), retrieval, guardrails, evaluation, and the observability that tells you what it all costs and whether it works.
 
@@ -32,7 +32,7 @@ I work across the whole model-to-production path: foundation model integration (
 
 | | |
 |---|---|
-| 🛡️ **100% of LLM traffic screened** | Prompt/response guardrails on an enterprise LLM gateway (LiteLLM + Vertex AI Model Armor + Azure Prompt Shield) with a **fail-closed** contract — zero unscreened requests reach a model |
+| 🛡️ **100% of LLM traffic screened** | Prompt/response guardrails on an enterprise LLM gateway (LiteLLM + Vertex AI Model Armor + Azure Prompt Shield) with a **fail-closed** contract so no unscreened request reaches a model |
 | 📡 **Millions of spans & traces** | Production LLM observability with OpenTelemetry, GenAI metrics and per-feature cost attribution; Datadog dashboards & alerts as code |
 | 👥 **20,000+ users** | Built an enterprise GenAI Gateway across 4 business areas with multi-backend RAG (pgvector, OpenSearch, Kendra) on Bedrock & SageMaker |
 | 🤖 **Agentic AI team lead** | Interviewed 30+ engineers to build an AI Engineering team and led the next-gen authentication system for thousands of employees |
@@ -115,7 +115,7 @@ I work across the whole model-to-production path: foundation model integration (
 ## 💼 Experience
 
 <details open>
-<summary><b>Senior AI Engineer</b> — Transcenda (client: Workiva) · 2026 – Present</summary>
+<summary><b>Senior AI Engineer</b>, Transcenda (client: Workiva) · 2026 to Present</summary>
 <br/>
 
 - Secured **100% of LLM traffic** on an enterprise LLM gateway with custom LiteLLM guardrails, Vertex AI Model Armor, Azure Prompt Shield and an output filter against data exfiltration
@@ -127,7 +127,7 @@ I work across the whole model-to-production path: foundation model integration (
 </details>
 
 <details>
-<summary><b>Senior AI/ML Backend Engineer</b> — American Express · Feb 2025 – May 2026</summary>
+<summary><b>Senior AI/ML Backend Engineer</b>, American Express · Feb 2025 to May 2026</summary>
 <br/>
 
 - Interviewed 30+ engineers to build the AI Engineering team behind an **Agentic AI system**
@@ -137,7 +137,7 @@ I work across the whole model-to-production path: foundation model integration (
 </details>
 
 <details>
-<summary><b>Senior AI Application Engineer</b> — Stellantis · Apr 2024 – Feb 2025</summary>
+<summary><b>Senior AI Application Engineer</b>, Stellantis · Apr 2024 to Feb 2025</summary>
 <br/>
 
 - Built the **GenAI Gateway** serving **20,000+ users** across sales, compliance, manufacturing and supply chain on Bedrock and SageMaker
@@ -147,7 +147,7 @@ I work across the whole model-to-production path: foundation model integration (
 </details>
 
 <details>
-<summary><b>Earlier roles</b> — Going2 · Infox · Uplandme · Ewally · Venx · IFRN (2019 – 2024)</summary>
+<summary><b>Earlier roles</b>, Going2 · Infox · Uplandme · Ewally · Venx · IFRN (2019 to 2024)</summary>
 <br/>
 
 - **Generative AI Software Engineer (Going2):** NL2SQL chatbot with Flowise + LangChain; GenAI features on GCP with Terraform
@@ -161,11 +161,11 @@ I work across the whole model-to-production path: foundation model integration (
 
 ## 🎓 Education & certifications
 
-- 🎓 **Post Graduate in Artificial Intelligence and Data Science** — UNINTER (2024)
-- 🎓 **Technologist in Systems Analysis and Development** — IFRN (2022)
-- 📜 **Anthropic** — Introduction to MCP · Model Context Protocol: Advanced Topics
-- 📜 **DeepLearning.AI** — Agentic AI · LLMOps · LLMs as Operating Systems: Agent Memory · Long-Term Agentic Memory with LangGraph · AI Agents in LangGraph · Generative AI with LLMs
-- 📜 **Databricks** — Generative AI Fundamentals
+- 🎓 **Post Graduate in Artificial Intelligence and Data Science**: UNINTER (2024)
+- 🎓 **Technologist in Systems Analysis and Development**: IFRN (2022)
+- 📜 **Anthropic**: Introduction to MCP · Model Context Protocol: Advanced Topics
+- 📜 **DeepLearning.AI**: Agentic AI · LLMOps · LLMs as Operating Systems: Agent Memory · Long-Term Agentic Memory with LangGraph · AI Agents in LangGraph · Generative AI with LLMs
+- 📜 **Databricks**: Generative AI Fundamentals
 
 ---
 
