@@ -21,7 +21,7 @@
 
 <br/><br/>
 
-<a href="https://vithorluk.github.io"><img src="https://raw.githubusercontent.com/vithorluk/vithorluk/main/assets/site-preview.png" alt="Preview of vithorluk.github.io: AI architecture consulting with animated reference architectures" width="860" /></a>
+<a href="https://vithorluk.github.io"><img src="https://raw.githubusercontent.com/vithorluk/vithorluk/main/assets/site-preview.png?v=2" alt="Preview of vithorluk.github.io: AI architecture consulting with animated reference architectures" width="860" /></a>
 
 <sub>Animated reference architectures, real production numbers and ways to work together. <a href="https://vithorluk.github.io">Open the full site</a>.</sub>
 </div>
