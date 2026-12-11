@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:000000&height=220&section=header&text=Vithor%20Varela&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20AI%20Engineer&descSize=22&descAlignY=60" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0b1220,100:000000&height=220&section=header&text=Vithor%20Varela&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20AI%20Engineer&descSize=22&descAlignY=60" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=D4AF37&center=true&vCenter=true&width=700&lines=LLM+Gateways+%26+Guardrails+in+production;RAG+pipelines+%7C+Agentic+AI+%7C+Multi-Agent+Systems;LLM+Observability+%26+Evaluation+at+scale;7%2B+years+shipping+software+%E2%80%94+Python+%26+TypeScript" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=LLM+Gateways+%26+Guardrails+in+production;RAG+pipelines+%7C+Agentic+AI+%7C+Multi-Agent+Systems;LLM+Observability+%26+Evaluation+at+scale;7%2B+years+shipping+software+%E2%80%94+Python+%26+TypeScript" alt="typing" />
 </a>
 
 <br/>
 
-![Location](https://img.shields.io/badge/📍_Parnamirim,_Brazil_(Remote)-111111?style=for-the-badge&labelColor=111111&color=111111)
-![English](https://img.shields.io/badge/English-C1-111111?style=for-the-badge&labelColor=111111&color=111111)
-![Profile Views](https://komarev.com/ghpvc/?username=vithorluk&label=Profile+views&color=D4AF37&labelColor=111111&style=for-the-badge)
+![Location](https://img.shields.io/badge/📍_Parnamirim,_Brazil_(Remote)-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117)
+![English](https://img.shields.io/badge/English-C1-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117)
+![Profile Views](https://komarev.com/ghpvc/?username=vithorluk&label=Profile+views&color=3B82F6&labelColor=0d1117&style=for-the-badge)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-vithor--varela-111111?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://linkedin.com/in/vithor-varela)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-vithor--varela-0d1117?style=for-the-badge&logo=linkedin&logoColor=3B82F6)](https://linkedin.com/in/vithor-varela)
 
 </div>
 
@@ -46,67 +46,67 @@ I work across the whole model-to-production path: foundation model integration (
 
 **Generative AI & Agents**
 
-![Claude](https://img.shields.io/badge/Claude-141414?style=flat-square&logo=anthropic&logoColor=D4AF37&labelColor=141414)
-![OpenAI](https://img.shields.io/badge/OpenAI-141414?style=flat-square&logo=openai&logoColor=D4AF37&labelColor=141414)
-![LangChain](https://img.shields.io/badge/LangChain-141414?style=flat-square&logo=langchain&logoColor=D4AF37&labelColor=141414)
-![LangGraph](https://img.shields.io/badge/LangGraph-141414?style=flat-square&logoColor=D4AF37&labelColor=141414)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-141414?style=flat-square&logoColor=D4AF37&labelColor=141414)
-![LiteLLM](https://img.shields.io/badge/LiteLLM-141414?style=flat-square&logoColor=D4AF37&labelColor=141414)
-![MCP](https://img.shields.io/badge/MCP-141414?style=flat-square&logoColor=D4AF37&labelColor=141414)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-141414?style=flat-square&logo=huggingface&logoColor=D4AF37&labelColor=141414)
+![Claude](https://img.shields.io/badge/Claude-0d1117?style=flat-square&logo=anthropic&logoColor=3B82F6&labelColor=0d1117)
+![OpenAI](https://img.shields.io/badge/OpenAI-0d1117?style=flat-square&logo=openai&logoColor=3B82F6&labelColor=0d1117)
+![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=flat-square&logo=langchain&logoColor=3B82F6&labelColor=0d1117)
+![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=flat-square&logoColor=3B82F6&labelColor=0d1117)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-0d1117?style=flat-square&logoColor=3B82F6&labelColor=0d1117)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-0d1117?style=flat-square&logoColor=3B82F6&labelColor=0d1117)
+![MCP](https://img.shields.io/badge/MCP-0d1117?style=flat-square&logoColor=3B82F6&labelColor=0d1117)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0d1117?style=flat-square&logo=huggingface&logoColor=3B82F6&labelColor=0d1117)
 
 **RAG & Vector Search**
 
-![pgvector](https://img.shields.io/badge/pgvector-141414?style=flat-square&logo=postgresql&logoColor=D4AF37&labelColor=141414)
-![OpenSearch](https://img.shields.io/badge/OpenSearch-141414?style=flat-square&logo=opensearch&logoColor=D4AF37&labelColor=141414)
-![Amazon Kendra](https://img.shields.io/badge/Amazon_Kendra-141414?style=flat-square&logo=amazonwebservices&logoColor=D4AF37&labelColor=141414)
+![pgvector](https://img.shields.io/badge/pgvector-0d1117?style=flat-square&logo=postgresql&logoColor=3B82F6&labelColor=0d1117)
+![OpenSearch](https://img.shields.io/badge/OpenSearch-0d1117?style=flat-square&logo=opensearch&logoColor=3B82F6&labelColor=0d1117)
+![Amazon Kendra](https://img.shields.io/badge/Amazon_Kendra-0d1117?style=flat-square&logo=amazonwebservices&logoColor=3B82F6&labelColor=0d1117)
 
 **LLM Platforms & Safety**
 
-![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-141414?style=flat-square&logo=amazonwebservices&logoColor=D4AF37&labelColor=141414)
-![SageMaker](https://img.shields.io/badge/SageMaker-141414?style=flat-square&logo=amazonsagemaker&logoColor=D4AF37&labelColor=141414)
-![Vertex AI](https://img.shields.io/badge/Vertex_AI-141414?style=flat-square&logo=googlecloud&logoColor=D4AF37&labelColor=141414)
-![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-141414?style=flat-square&logo=microsoftazure&logoColor=D4AF37&labelColor=141414)
-![Model Armor](https://img.shields.io/badge/Model_Armor-141414?style=flat-square&logo=googlecloud&logoColor=D4AF37&labelColor=141414)
+![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-0d1117?style=flat-square&logo=amazonwebservices&logoColor=3B82F6&labelColor=0d1117)
+![SageMaker](https://img.shields.io/badge/SageMaker-0d1117?style=flat-square&logo=amazonsagemaker&logoColor=3B82F6&labelColor=0d1117)
+![Vertex AI](https://img.shields.io/badge/Vertex_AI-0d1117?style=flat-square&logo=googlecloud&logoColor=3B82F6&labelColor=0d1117)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0d1117?style=flat-square&logo=microsoftazure&logoColor=3B82F6&labelColor=0d1117)
+![Model Armor](https://img.shields.io/badge/Model_Armor-0d1117?style=flat-square&logo=googlecloud&logoColor=3B82F6&labelColor=0d1117)
 
 **LLMOps & Observability**
 
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-141414?style=flat-square&logo=opentelemetry&logoColor=D4AF37&labelColor=141414)
-![Datadog](https://img.shields.io/badge/Datadog-141414?style=flat-square&logo=datadog&logoColor=D4AF37&labelColor=141414)
-![MLflow](https://img.shields.io/badge/MLflow-141414?style=flat-square&logo=mlflow&logoColor=D4AF37&labelColor=141414)
-![ClearML](https://img.shields.io/badge/ClearML-141414?style=flat-square&logoColor=D4AF37&labelColor=141414)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-0d1117?style=flat-square&logo=opentelemetry&logoColor=3B82F6&labelColor=0d1117)
+![Datadog](https://img.shields.io/badge/Datadog-0d1117?style=flat-square&logo=datadog&logoColor=3B82F6&labelColor=0d1117)
+![MLflow](https://img.shields.io/badge/MLflow-0d1117?style=flat-square&logo=mlflow&logoColor=3B82F6&labelColor=0d1117)
+![ClearML](https://img.shields.io/badge/ClearML-0d1117?style=flat-square&logoColor=3B82F6&labelColor=0d1117)
 
 **Languages & Backend**
 
-![Python](https://img.shields.io/badge/Python-141414?style=flat-square&logo=python&logoColor=D4AF37&labelColor=141414)
-![TypeScript](https://img.shields.io/badge/TypeScript-141414?style=flat-square&logo=typescript&logoColor=D4AF37&labelColor=141414)
-![Go](https://img.shields.io/badge/Go-141414?style=flat-square&logo=go&logoColor=D4AF37&labelColor=141414)
-![FastAPI](https://img.shields.io/badge/FastAPI-141414?style=flat-square&logo=fastapi&logoColor=D4AF37&labelColor=141414)
-![Django](https://img.shields.io/badge/Django-141414?style=flat-square&logo=django&logoColor=D4AF37&labelColor=141414)
-![NestJS](https://img.shields.io/badge/NestJS-141414?style=flat-square&logo=nestjs&logoColor=D4AF37&labelColor=141414)
-![React](https://img.shields.io/badge/React-141414?style=flat-square&logo=react&logoColor=D4AF37&labelColor=141414)
-![Next.js](https://img.shields.io/badge/Next.js-141414?style=flat-square&logo=nextdotjs&logoColor=D4AF37&labelColor=141414)
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3B82F6&labelColor=0d1117)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3B82F6&labelColor=0d1117)
+![Go](https://img.shields.io/badge/Go-0d1117?style=flat-square&logo=go&logoColor=3B82F6&labelColor=0d1117)
+![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=3B82F6&labelColor=0d1117)
+![Django](https://img.shields.io/badge/Django-0d1117?style=flat-square&logo=django&logoColor=3B82F6&labelColor=0d1117)
+![NestJS](https://img.shields.io/badge/NestJS-0d1117?style=flat-square&logo=nestjs&logoColor=3B82F6&labelColor=0d1117)
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=3B82F6&labelColor=0d1117)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=3B82F6&labelColor=0d1117)
 
 **Data**
 
-![Snowflake](https://img.shields.io/badge/Snowflake-141414?style=flat-square&logo=snowflake&logoColor=D4AF37&labelColor=141414)
-![dbt](https://img.shields.io/badge/dbt-141414?style=flat-square&logo=dbt&logoColor=D4AF37&labelColor=141414)
-![Dagster](https://img.shields.io/badge/Dagster-141414?style=flat-square&logo=dagster&logoColor=D4AF37&labelColor=141414)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-141414?style=flat-square&logo=postgresql&logoColor=D4AF37&labelColor=141414)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-141414?style=flat-square&logo=amazondynamodb&logoColor=D4AF37&labelColor=141414)
-![Redis](https://img.shields.io/badge/Redis-141414?style=flat-square&logo=redis&logoColor=D4AF37&labelColor=141414)
-![Kafka](https://img.shields.io/badge/Kafka-141414?style=flat-square&logo=apachekafka&logoColor=D4AF37&labelColor=141414)
+![Snowflake](https://img.shields.io/badge/Snowflake-0d1117?style=flat-square&logo=snowflake&logoColor=3B82F6&labelColor=0d1117)
+![dbt](https://img.shields.io/badge/dbt-0d1117?style=flat-square&logo=dbt&logoColor=3B82F6&labelColor=0d1117)
+![Dagster](https://img.shields.io/badge/Dagster-0d1117?style=flat-square&logo=dagster&logoColor=3B82F6&labelColor=0d1117)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=3B82F6&labelColor=0d1117)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-0d1117?style=flat-square&logo=amazondynamodb&logoColor=3B82F6&labelColor=0d1117)
+![Redis](https://img.shields.io/badge/Redis-0d1117?style=flat-square&logo=redis&logoColor=3B82F6&labelColor=0d1117)
+![Kafka](https://img.shields.io/badge/Kafka-0d1117?style=flat-square&logo=apachekafka&logoColor=3B82F6&labelColor=0d1117)
 
 **Cloud & DevOps**
 
-![AWS](https://img.shields.io/badge/AWS-141414?style=flat-square&logo=amazonwebservices&logoColor=D4AF37&labelColor=141414)
-![GCP](https://img.shields.io/badge/GCP-141414?style=flat-square&logo=googlecloud&logoColor=D4AF37&labelColor=141414)
-![Azure](https://img.shields.io/badge/Azure-141414?style=flat-square&logo=microsoftazure&logoColor=D4AF37&labelColor=141414)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-141414?style=flat-square&logo=kubernetes&logoColor=D4AF37&labelColor=141414)
-![Terraform](https://img.shields.io/badge/Terraform-141414?style=flat-square&logo=terraform&logoColor=D4AF37&labelColor=141414)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-141414?style=flat-square&logo=argo&logoColor=D4AF37&labelColor=141414)
-![Docker](https://img.shields.io/badge/Docker-141414?style=flat-square&logo=docker&logoColor=D4AF37&labelColor=141414)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-141414?style=flat-square&logo=githubactions&logoColor=D4AF37&labelColor=141414)
+![AWS](https://img.shields.io/badge/AWS-0d1117?style=flat-square&logo=amazonwebservices&logoColor=3B82F6&labelColor=0d1117)
+![GCP](https://img.shields.io/badge/GCP-0d1117?style=flat-square&logo=googlecloud&logoColor=3B82F6&labelColor=0d1117)
+![Azure](https://img.shields.io/badge/Azure-0d1117?style=flat-square&logo=microsoftazure&logoColor=3B82F6&labelColor=0d1117)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0d1117?style=flat-square&logo=kubernetes&logoColor=3B82F6&labelColor=0d1117)
+![Terraform](https://img.shields.io/badge/Terraform-0d1117?style=flat-square&logo=terraform&logoColor=3B82F6&labelColor=0d1117)
+![ArgoCD](https://img.shields.io/badge/ArgoCD-0d1117?style=flat-square&logo=argo&logoColor=3B82F6&labelColor=0d1117)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=3B82F6&labelColor=0d1117)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=flat-square&logo=githubactions&logoColor=3B82F6&labelColor=0d1117)
 
 </div>
 
@@ -173,11 +173,11 @@ I work across the whole model-to-production path: foundation model integration (
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=vithorluk&theme=dark&hide_border=true&background=000000&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9C9C9&dates=8A8A8A" alt="streak" />
+<img src="https://streak-stats.demolab.com/?user=vithorluk&theme=dark&hide_border=true&background=000000&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9C9C9&dates=8A8A8A" alt="streak" />
 
 <br/><br/>
 
-<img src="https://ghchart.rshah.org/D4AF37/vithorluk" alt="contributions" width="720" />
+<img src="https://ghchart.rshah.org/3B82F6/vithorluk" alt="contributions" width="720" />
 
 </div>
 
@@ -187,8 +187,8 @@ I work across the whole model-to-production path: foundation model integration (
 
 ### 🤝 Open to connect on LLM platforms, agentic systems and LLMOps
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://linkedin.com/in/vithor-varela)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=3B82F6)](https://linkedin.com/in/vithor-varela)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:000000&height=120&section=footer" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0b1220,100:000000&height=120&section=footer" alt="footer" />
 
 </div>
