@@ -126,6 +126,26 @@ Beyond building, I work as a **consultant to engineering teams on AI systems arc
 
 ---
 
+## Companies
+
+<div align="center">
+
+![Workiva](https://img.shields.io/badge/Workiva-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
+![Transcenda](https://img.shields.io/badge/Transcenda-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
+![American Express](https://img.shields.io/badge/American_Express-0d1117?style=for-the-badge&logo=americanexpress&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
+![Stellantis](https://img.shields.io/badge/Stellantis-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
+![Going2](https://img.shields.io/badge/Going2-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
+
+![Infox](https://img.shields.io/badge/Infox-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
+![Uplandme](https://img.shields.io/badge/Uplandme-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
+![Ewally](https://img.shields.io/badge/Ewally-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
+![Venx](https://img.shields.io/badge/Venx-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
+![IFRN](https://img.shields.io/badge/IFRN-0d1117?style=for-the-badge&logoColor=3B82F6&labelColor=0d1117&color=0d1117)
+
+</div>
+
+---
+
 ## Experience
 
 <details open>
