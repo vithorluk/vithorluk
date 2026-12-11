@@ -14,6 +14,16 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vithor--varela-1E293B?style=for-the-badge&logo=linkedin&logoColor=1E293B)](https://linkedin.com/in/vithor-varela)
 
+
+<br/>
+
+<a href="https://vithorluk.github.io"><img src="https://img.shields.io/badge/Visit_my_website-vithorluk.github.io-3D5A8A?style=for-the-badge&logo=githubpages&logoColor=FFFFFF&labelColor=1E293B" alt="Visit my website" height="44" /></a>
+
+<br/><br/>
+
+<a href="https://vithorluk.github.io"><img src="https://raw.githubusercontent.com/vithorluk/vithorluk/main/assets/site-preview.png" alt="Preview of vithorluk.github.io: AI architecture consulting with animated reference architectures" width="860" /></a>
+
+<sub>Animated reference architectures, real production numbers and ways to work together. <a href="https://vithorluk.github.io">Open the full site</a>.</sub>
 </div>
 
 ---
@@ -215,7 +225,7 @@ Beyond building, I work as a **consultant to engineering teams on AI systems arc
 
 ### Open to consulting on AI systems architecture, LLM platforms and agentic systems
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1E293B?style=for-the-badge&logo=linkedin&logoColor=1E293B)](https://linkedin.com/in/vithor-varela)
+[![Website](https://img.shields.io/badge/Website-vithorluk.github.io-3D5A8A?style=for-the-badge&logo=githubpages&logoColor=FFFFFF&labelColor=1E293B)](https://vithorluk.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1E293B?style=for-the-badge&logo=linkedin&logoColor=1E293B)](https://linkedin.com/in/vithor-varela)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1E293B,100:000000&height=120&section=footer" alt="footer" />
 
